@@ -1,4 +1,4 @@
-# My Country Bharat & Its Cultures
+# My Country Bharat(INDIA) & Its Cultures
 
 A single-page 3D journey: the Big Bang, the solar system, Earth, then a satellite relief map of India whose states and districts lift under the mouse. Each state opens on its own textile with 3D monuments, animals and dolls, its districts, and an information panel.
 
