@@ -1,0 +1,798 @@
+#Andaman and Nicobar Islands
+Nicobars|Coconut products
+North and Middle Andaman|Fisheries
+South Andamans|Marine products
+#Andhra Pradesh
+Alluri Sitarama Raju|Araku coffee; Bamboo craft
+Anakapalli|Lacquerware and wooden toys; Palm leaf
+Anantapur|Cotton and jeans wear; Dharmavaram silk sarees
+Annamayya|Cotton and jeans wear; Red sander wood carvings
+Bapatla|Granite cutting; Cotton bags
+Chittoor|Venkatagiri sarees; Mango pulp
+Konaseema|Banana fibre; Bandaru Lanka sarees
+East Godavari|Fruit-based foods; Ratnam pens
+Eluru|Gold jewellery; Hand-knotted carpets
+Guntur|Chillies; Bronze casting
+Kakinada|Uppada Jamdani sarees; Peddapuram silk dhotis
+Krishna|Machilipatnam kalamkari; Kalamkari block printing
+Kurnool|Stone-carved products; Gadwal sarees
+Nandyal|Banganapalle mangoes; Nandivargam towels
+NTR|Kondapalli toys; Bandar art silk sarees
+Palnadu|Durgi stone carving; Sattenapalli bedsheets
+Parvathipuram Manyam|Bobbili veena; Bobbili sarees
+Prakasam|Black Galaxy granite; Ethamukkala check lungis
+Sri Potti Sriramulu Nellore|Udayagiri wooden cutlery; Patturu sarees
+Sri Sathya Sai|Silk sarees; Leather puppets
+Srikakulam|Ponduru cotton sarees; Budithi brassware
+Tirupati|Srikalahasti kalamkari; Venkatagiri cotton sarees
+Visakhapatnam|Seafood cluster; Basket weaving
+Vizianagaram|Mango jelly; Bobbili veena
+West Godavari|Processed prawns; Veeravasaram sarees
+YSR|Vonipenta brass; Madhavaram sarees
+#Arunachal Pradesh
+Anjaw|Large cardamom
+Bichom|Large cardamom
+Changlang|Handloom and handicrafts
+Dibang Valley|Kiwi
+East Kameng|Orange
+East Siang|Textiles and handloom
+Kamle|Organic green tea
+Keyi Panyor|Sweet chestnut
+Kra Daadi|Large cardamom
+Kurung Kumey|Large cardamom
+Lepa Rada|Finger millet
+Lohit|Mustard seed
+Longding|Foxtail millet
+Lower Dibang Valley|Traditional textiles
+Lower Siang|Areca nut
+Lower Subansiri|Kiwi
+Namsai|Khampti rice
+Pakke Kessang|Jua and Lahi rice
+Papum Pare|Turmeric
+Shi Yomi|Kiwi
+Siang|Ginger
+Tawang|Monpa hand bags
+Tirap|Pickle
+Upper Siang|Cane and bamboo products
+Upper Subansiri|Finger millet
+West Kameng|Kidney beans
+West Siang|Pineapple
+#Assam
+Bajali|Rice
+Baksa|Honey
+Barpeta|Bell metal products
+Biswanath|Tea
+Bongaigaon|Maize
+Cachar|Scented and glutinous rice
+Charaideo|Aromatic rice
+Chirang|Lemon
+Darrang|Vegetables
+Dhemaji|Red rice
+Dhubri|Chilli
+Dibrugarh|Organic tea
+Dima Hasao|Ginger
+Goalpara|Banana
+Golaghat|Agarwood products
+Hailakandi|Areca nut
+Hojai|Jaggery
+Jorhat|Bhut jolokia
+Kamrup Metropolitan|Eri, Muga and Assam silk furnishings
+Kamrup|Banana
+Karbi Anglong|Ginger
+Karimganj|Areca leaf plates
+Kokrajhar|Mushroom
+Lakhimpur|Silk and cotton handloom
+Majuli|Mustard seeds
+Morigaon|Maize
+Nagaon|Pearl
+Nalbari|Rice products
+Sivasagar|Rice products
+Sonitpur|Parboiled and steam rice
+South Salmara Mankachar|Processed cashew nuts
+Tamulpur|Honey
+Tinsukia|Assam lemon
+Udalguri|Orthodox and green tea; Eri silk
+West Karbi Anglong|Ginger
+#Bihar
+Araria|Makhana; Jute
+Arwal|Mushroom; Pumpkin
+Aurangabad|Lemon grass; Strawberry
+Banka|Banka silk; Katarni rice
+Begusarai|Maize; Chilli
+Bhagalpur|Bhagalpur silk; Manjusha painting
+Bhojpur|Bhojpur painting; Applique work
+Buxar|Sonachur rice; Mentha
+Darbhanga|Makhana; Madhubani paintings
+East Champaran|Seep buttons; Litchi
+Gaya|Stone art; Tilkut
+Gopalganj|Sugarcane; Turmeric
+Jamui|Crochet goods; Jackfruit
+Jehanabad|Mushroom; Rice
+Kaimur|Rice; Carpet
+Katihar|Jute; Makhana
+Khagaria|Banana; Bamboo art
+Kishanganj|Tea; Pineapple
+Lakhisarai|Tomato; Masoor pulses
+Madhepura|Bamboo art; Mango
+Madhubani|Madhubani painting; Sikki painting
+Munger|Lemon grass; Mentha
+Muzaffarpur|Shahi litchi; Sujni embroidery
+Nalanda|Bawan Booti weave; Silao khaja
+Nawada|Magahi paan; Handloom
+Patna|Brass metal work; Tikuli paintings
+Purnia|Bamboo art; Jute
+Rohtas|Menthol; Sonachur rice
+Saharsa|Makhana
+Samastipur|Bamboo art; Turmeric
+Saran|Tomato
+Sheikhpura|Onion
+Sheohar|Maize
+Sitamarhi|Sikki art; Applique work
+Siwan|Mentha
+Supaul|Lac bangles; Makhana
+Vaishali|Sujni embroidery; Banana
+West Champaran|Marcha chura; Ready-made garments
+#Chandigarh
+Chandigarh|Tourism
+#Chhattisgarh
+Balod|Handloom
+Baloda Bazar|Rice products (poha)
+Balrampur|Jiraphul rice
+Bastar|Bell metal (dhokra); Tamarind
+Bametara|Papaya products
+Bijapur|Forest produce (tamarind, mahua)
+Bilaspur|Black rice
+Dantewada|Forest produce (tamarind)
+Dhamtari|Rice
+Durg|Tomato products
+Gariaband|Forest produce (chironji)
+Gaurella Pendra Marwahi|Groundnuts
+Janjgir-Champa|Kosa silk
+Jashpur|Litchi
+Kabirdham|Sugarcane products; Jaggery
+Kanker|Custard apple products
+Khairagarh|Soyabean
+Kondagaon|Bell metal (dhokra); Bastar craft
+Korba|Forest produce (mahua)
+Koriya|Tomato
+Mahasamund|Milk products
+Manendragarh|Tomato
+Mohla-Manpur|Soyabean
+Mungeli|Groundnuts
+Narayanpur|Black gram
+Raigarh|Tomato
+Raipur|Papaya products
+Rajnandgaon|Soyabean
+Sakti|Kosa silk
+Sarangarh|Tomato
+Sukma|Wooden craft; Millet products
+Surajpur|Turmeric; Potato
+Surguja|Jackfruit; Potato
+#Dadra and Nagar Haveli and Daman and Diu
+Dadra & Nagar Haveli|Textile yarn
+Daman|Plastic products
+Diu|Marine products
+#Delhi
+Central|Dry fruits and spices
+East|Ceramic tiles; Sanitary goods
+New Delhi|Automobile refurbishing components
+North|Light engineering goods
+North East|Apparel (jackets, jeans)
+North West|Stainless steel utensils
+South|Tourism; Hospitality services
+South West|Milk products
+West|Furniture
+#Goa
+North Goa|Cashew nuts; Feni
+South Goa|Feni; Cashew nuts
+#Gujarat
+Ahmedabad|Garments; Terracotta
+Amreli|Peanut products; Beadwork
+Anand|Milk products; Agate stone
+Aravalli|Agro processing
+Banaskantha|Granite and marble; Soof embroidery
+Bharuch|Chemicals; Sujani weave
+Bhavnagar|Dehydrated onion; Beadwork
+Botad|Groundnuts; Cotton ginning
+Chhota Udaipur|Furniture; Pithora painting
+Dahod|Corn products; Soyabean products
+Dang|Nagli millet products; Strawberry products
+Devbhumi Dwarka|Fish; Khambhaliya shawl
+Gandhinagar|Software services; Wood work
+Gir Somnath|Kesar mango; Marine products
+Sabarkantha|Ceramic tiles; Potato
+Jamnagar|Bandhni; Petrochemicals
+Junagadh|Groundnut products; Beadwork
+Kutch|Handicrafts; Green dates
+Kheda|Agro products; Mathia
+Mahisagar|Papaya products
+Mehsana|Dairy products; Agri products
+Morbi|Ceramic tiles; Pottery
+Narmada|Banana; Bamboo products
+Navsari|Hafus mango; Warli art
+Panchmahal|Plastic products; Turmeric
+Patan|Double ikat (Patola); Cumin
+Porbandar|Queen fish
+Rajkot|Engineering goods; Single ikat
+Surat|Gems and jewellery; Zari and zardozi
+Surendranagar|Single ikat; Tangaliya shawl
+Tapi|Rice products; Bamboo products
+Vadodara|Pharmaceuticals; Engineering products
+Valsad|Chemical products; Mango
+#Haryana
+Ambala|Scientific equipment; Precision engineering
+Bhiwani|Milk products; Cattle feed
+Charkhi Dadri|Mining equipment; Wooden handicrafts
+Faridabad|Auto components; Machine tools
+Fatehabad|Cotton products; Farm implements
+Gurugram|Textiles and apparel; Engineering goods
+Hisar|Steel products; Dairy products
+Jhajjar|Footwear
+Jind|Poultry feed; Engineering goods
+Kaithal|Rice milling and dairy; Metal products
+Karnal|Ayurvedic products; Food processing
+Kurukshetra|Farm implements; Tourism
+Mahendragarh|Mustard oil
+Nuh|Apparel; Food processing
+Palwal|Farm and dairy machinery
+Panchkula|Auto parts; Pharmaceuticals
+Panipat|Handloom and textiles
+Rewari|Motorcycles; Engineering goods
+Rohtak|Fasteners; Machine tools
+Sirsa|Cotton products; Sheet fabrication
+Sonipat|Plastic moulded products; Food processing
+Yamunanagar|Plywood; Metal utensils
+#Himachal Pradesh
+Bilaspur|Amla processing
+Chamba|Chamba rumal
+Hamirpur|Agro-product processing
+Kangra|Kangra tea; Kangra paintings
+Kinnaur|Chulli (apricot) oil
+Kullu|Kullu shawl
+Lahaul and Spiti|Seabuckthorn processing
+Mandi|Steel furniture
+Shimla|Tourism
+Sirmaur|Corrugated boxes
+Solan|Mushrooms
+Una|Light engineering
+#Jammu and Kashmir
+Anantnag|Trout
+Bandipora|Crewel shawl
+Baramulla|Apples
+Budgam|Kani shawls
+Doda|Lavender oil
+Ganderbal|Wicker willow
+Jammu|Basmati rice
+Kathua|Basohli pashmina; Basohli painting
+Kishtwar|Saffron
+Kulgam|Garlic
+Kupwara|Walnut
+Poonch|Pecan nut
+Pulwama|Saffron
+Rajouri|Walnut
+Ramban|Honey
+Reasi|Aromatic plants
+Samba|Mushroom
+Shopian|Apple
+Srinagar|Silk carpet
+Udhampur|Garlic
+#Jharkhand
+Bokaro|Woodcraft
+Chatra|Vegetables
+Deoghar|Lac products
+Dhanbad|Coal
+Dumka|Bamboo
+East Singhbhum|Paitkar painting
+Garhwa|Carpets
+Giridih|Steel bars
+Godda|Tasar silk
+Gumla|Ragi
+Hazaribagh|Sohrai painting
+Jamtara|Cashew nuts
+Khunti|Lac
+Koderma|Mica
+Latehar|Mahua
+Lohardaga|Honey
+Pakur|Jute
+Palamu|Arhar pulses
+Ramgarh|Silver jewellery
+Ranchi|Ready-made garments
+Sahibganj|Jute
+Saraikela-Kharsawan|Kharsawan silk
+Simdega|Forest produce
+West Singhbhum|Custard apple
+#Karnataka
+Bagalkote|Ilkal saree
+Ballari|Steel; Denim jeans
+Belagavi|Auto components; Foundry
+Bengaluru Rural|Aerospace and defence; Garments
+Bengaluru Urban|IT services; Silk sarees
+Bidar|Bidriware
+Chamarajanagara|Turmeric; Stone work
+Chikkaballapura|Electronics; Shidlaghatta sarees
+Chikkamagaluru|Arabica coffee; Spices
+Chitradurga|Molakalmuru sarees
+Dakshina Kannada|Marine products; Textile processing
+Davanagere|Millets; Cotton ginning
+Dharwad|Consumer goods; Valve manufacture
+Gadag|Byadagi chillies; Textiles
+Hassan|Coir products; Jacquard bedsheets
+Haveri|Byadagi chilli; Spice products
+Kalaburagi|Toor dal; Cement
+Kodagu|Coffee; Spices
+Kolar|Automobiles; Shivarapatna stone craft
+Koppal|Kinhal toys
+Mandya|Jaggery; Rice products
+Mysuru|Electronics; Rosewood inlay
+Raichur|Pharma; Cotton products
+Ramanagara|Channapatna toys; Electric vehicles
+Shivamogga|Biopharma; Wood carving
+Tumakuru|Machine tools; Coir
+Udupi|Marine products; Gems and jewellery
+Uttara Kannada|Spices; Ayurvedic medicine
+Vijayanagara|Lambani embroidery
+Vijayapura|Raisins; Farm implements
+Yadgir|Pharmaceuticals; Cotton products
+#Kerala
+Alappuzha|Coir products
+Ernakulam|Spice oleoresins
+Idukki|Spices
+Kannur|Handloom products
+Kasaragod|Cashew products
+Kollam|Cashew nut products
+Kottayam|Rubber products
+Kozhikode|Coconut products
+Malappuram|Food products
+Palakkad|Matta rice
+Pathanamthitta|Food products
+Thiruvananthapuram|Handloom products
+Thrissur|Coconut products
+Wayanad|Coffee
+#Ladakh
+Kargil|Apricot; Tourism
+Leh|Seabuckthorn; Pashmina
+#Lakshadweep
+Lakshadweep|Coconut products
+#Madhya Pradesh
+Agar Malwa|Oranges
+Alirajpur|Mahua
+Anuppur|Kodo and kutki millet
+Ashoknagar|Chanderi handloom
+Barwani|Ginger
+Balaghat|Chinnor rice
+Betul|Teak
+Bhind|Mustard
+Bhopal|Zari zardozi; Jute products
+Burhanpur|Banana
+Chhatarpur|Wooden furniture
+Chhindwara|Oranges; Orange products
+Damoh|Gram
+Datia|Jaggery
+Dewas|Bamboo
+Dhar|Bagh prints
+Dindori|Kodo and kutki millet
+Guna|Coriander
+Gwalior|Sandstone tiles
+Harda|Bamboo
+Hoshangabad|Tourism
+Indore|Potato
+Jabalpur|Peas
+Jhabua|Kadaknath chicken
+Katni|Cut stone
+Khandwa|Onion
+Khargone|Chilli
+Mandla|Kodo and kutki millet
+Mandsaur|Garlic
+Morena|Mustard oil
+Narsinghpur|Toor dal
+Neemuch|Coriander
+Niwari|Ginger
+Panna|Gooseberry
+Raisen|Basmati rice
+Rajgarh|Orange
+Ratlam|Ratlami namkeen
+Rewa|Bamboo
+Sagar|Farm equipment
+Satna|Tomato
+Sehore|Wooden toys
+Seoni|Custard apple
+Shahdol|Turmeric
+Shajapur|Onion
+Sheopur|Guava
+Shivpuri|Cloth jacket
+Sidhi|Carpet (panja dari)
+Singrauli|Kodo and kutki millet
+Tikamgarh|Ginger
+Ujjain|Batik print
+Umaria|Mahua
+Vidisha|Farm equipment
+#Maharashtra
+Ahmednagar|Cane sugar; Dairy products
+Akola|Cotton ginning; Pulses
+Amravati|Textile; Mandarin orange
+Aurangabad|Kesar mango; Auto components
+Beed|Cotton oil; Custard apple
+Bhandara|Rice; Mineral products
+Buldhana|Cotton products; Planting seeds
+Chandrapur|Rice; Bamboo products
+Dhule|De-oiled cake; Textile
+Gadchiroli|Rice; Forest products
+Gondia|Rice; Bamboo articles
+Hingoli|Turmeric; Soyabean products
+Jalgaon|Banana; PVC pipes
+Jalna|Sweet orange; Steel bars
+Kolhapur|Jaggery; Engineering
+Latur|Soyabean products; Pulses
+Mumbai|Gems and jewellery; Leather
+Mumbai Suburban|Gems and jewellery; Marine produce
+Nagpur|Orange; Engineering
+Nanded|Soyabean products; Spices
+Nandurbar|Chilli powder; Textile
+Nashik|Grapes and raisins; Paithani sarees
+Osmanabad|Pulses; Sugar
+Palghar|Chikoo; Marine produce
+Parbhani|Grams; Jaggery
+Pune|Engineering goods; Frozen food
+Raigad|Marine produce; Iron and steel
+Ratnagiri|Alphonso mangoes; Marine produce
+Sangli|Turmeric; Pump spares
+Satara|Strawberries; Jaggery
+Sindhudurg|Vengurla cashew; Devgad mango
+Solapur|Terry towels; Pomegranate
+Thane|Garments and textiles; Millets
+Wardha|Cotton yarn; Waigaon turmeric
+Washim|Soyabean products; Cotton textiles
+Yavatmal|Cotton ginning; Dolomite and limestone
+#Manipur
+Bishnupur|Moirang Phee weave; Fanek
+Chandel|Turmeric
+Churachandpur|Tribal handicrafts
+Imphal East|Wangkhei Phee
+Imphal West|Laiphadibi dolls; Khurkhul muga
+Jiribam|Bamboo
+Kakching|Black Chakhao rice
+Kamjong|King chilli
+Kangpokpi|Turmeric
+Noney|Banana
+Pherzawl|Ginger
+Senapati|Kiwi
+Tamenglong|Tamenglong mandarin
+Tengnoupal|Bamboo
+Thoubal|Pineapple
+Ukhrul|Kachai lemon
+#Meghalaya
+East Garo Hills|Pineapple
+East Jaintia Hills|Turmeric
+East Khasi Hills|Khasi mandarin; Cane and bamboo handicrafts
+Eastern West Khasi Hills|Kiwi; Cane and bamboo products
+North Garo Hills|Banana
+Ribhoi|Pineapple; Eri silk handloom
+South Garo Hills|Jackfruit
+South West Garo Hills|Pineapple
+South West Khasi Hills|Honey
+West Garo Hills|Cashew
+West Jaintia Hills|Lakadong turmeric; Black pottery
+West Khasi Hills|Ginger; Cane and bamboo mats
+#Mizoram
+Aizawl|Dragon fruit
+Champhai|Mizo chilli; Passion fruit
+Hnahthial|Mizo chilli
+Khawzawl|Pineapple; Passion fruit
+Kolasib|Dragon fruit
+Lawngtlai|Mizo chilli
+Lunglei|Banana; Passion fruit
+Mamit|Turmeric
+Saitual|Ginger; Passion fruit
+Serchhip|Banana; Passion fruit
+Saiha|Mizo chilli
+#Nagaland
+Chumukedima|Pineapple
+Dimapur|Pineapple; Bamboo
+Kiphire|Kholar kidney beans
+Kohima|Pickle; Naga chilli
+Longleng|Ginger
+Mokokchung|Coffee; Tea
+Mon|Large cardamom; Tea
+Niuland|Banana; Yam
+Noklak|Millet; Ginger
+Peren|Naga king chilli; Handicraft
+Phek|Kiwi; Wood and bamboo
+Shamator|Kholar kidney beans
+Tseminyu|Turmeric
+Tuensang|Kholar kidney beans; Anthurium
+Wokha|Banana products; Ginger
+Zunheboto|Soyabean
+#Odisha
+Angul|Terracotta
+Balasore|Marine products; Stone craft
+Bargarh|Handloom
+Bhadrak|Rice; Fish
+Balangir|Cotton; Onion
+Boudh|Pata saree
+Cuttack|Silver filigree; Maniabandha handloom
+Deogarh|Watermelon; Orange
+Dhenkanal|Handicrafts; Cashew
+Gajapati|Cashew kernel; Granite slab
+Ganjam|Handloom; Cashew
+Jagatsinghpur|Rice; Marine products
+Jajpur|Stone carving; Handicraft
+Jharsuguda|Aluminium ingot; Chilli
+Kalahandi|Wood carving
+Kandhamal|Turmeric
+Kendrapara|Golden grass products
+Kendujhar|Terracotta
+Khordha|Fish products; Stone carving
+Koraput|Cashew
+Malkangiri|Millets; Tribal jewellery
+Mayurbhanj|Rice
+Nabarangpur|Maize
+Nayagarh|Brass and bell metal
+Nuapada|Cotton; Onion
+Puri|Pattachitra; Marine products
+Rayagada|Cotton; Tamarind
+Sambalpur|Bandha saree; Chilli
+Subarnapur|Bomkai sarees
+Sundergarh|Bamboo craft
+#Puducherry
+Karaikal|Chemicals
+Mahe|Coir products
+Puducherry|Pharmaceuticals
+Yanam|Fisheries
+#Punjab
+Amritsar|Embroidery; Achar and murabba
+Barnala|Towels; Poultry
+Bathinda|Kinnow; Honey
+Faridkot|Basmati rice; Farm implements
+Fatehgarh Sahib|Forged items; Rolling mill machinery
+Fazilka|Kinnow; Basmati rice
+Ferozepur|Basmati rice; Chillies
+Gurdaspur|Foundry; Jaggery
+Hoshiarpur|Tractor parts; Wood inlay
+Jalandhar|Sports goods; Hand tools
+Kapurthala|Diesel engine parts
+Ludhiana|Ready-made garments; Engineering goods
+Malerkotla|Metal casting; Embroidery
+Mansa|Cotton yarn; Farm implements
+Moga|Farm implements
+Pathankot|Litchi
+Patiala|Phulkari embroidery
+Rupnagar|Maize; Farm implements
+S.A.S. Nagar|Engineering goods; Sculptures
+Sangrur|Vegetable oil
+Shahid Bhagat Singh Nagar|Jaggery
+Sri Muktsar Sahib|Farm implements
+Tarn Taran|Basmati rice; Milk
+#Rajasthan
+Ajmer|Granite and marble products
+Alwar|Automobile parts
+Banswara|Marble products
+Baran|Garlic products
+Barmer|Kasheedakari embroidery
+Bharatpur|Agro-based products
+Bhilwara|Textile products
+Bikaner|Bikaneri namkeen
+Bundi|Rice
+Chittorgarh|Granite and marble products
+Churu|Wood products
+Dausa|Stone products
+Dholpur|Stone-based products
+Dungarpur|Granite products
+Hanumangarh|Agro-based products
+Jaipur|Gems and jewellery
+Jaisalmer|Yellow stone products
+Jalore|Granite products
+Jhalawar|Kota stone products
+Jhunjhunu|Wooden handicrafts
+Jodhpur|Wooden furniture
+Karauli|Sandstone products
+Kota|Kota Doria
+Nagaur|Pan methi and spices
+Pali|Textile products
+Pratapgarh|Thewa jewellery
+Rajsamand|Granite and marble products
+Sawai Madhopur|Marble products
+Sikar|Wooden furniture
+Sirohi|Marble products
+Sri Ganganagar|Mustard oil
+Tonk|Slate stone products
+Udaipur|Marble and granite products
+#Sikkim
+East|Tourism; Pharmaceuticals
+North|Buckwheat; Orange
+South|Tea; Dalle chillies
+West|Tourism; Trout fishing
+#Tamil Nadu
+Ariyalur|Cashew processing
+Chengalpattu|Automobile products
+Chennai|Engineering; Auto components
+Coimbatore|Motor pumps
+Cuddalore|Cashew nuts
+Dharmapuri|Ready-made garments; Auto components
+Dindigul|Coir pith blocks; Garlic
+Erode|Handloom and powerloom; Turmeric
+Kallakurichi|Rice food products
+Kancheepuram|Textile garments; Silk
+Kanyakumari|Cashew nuts
+Karur|Home textiles
+Krishnagiri|Mango processing
+Madurai|Ready-made garments
+Nagapattinam|Marine foods
+Namakkal|Poultry feed; Poultry products
+Nilgiris|Tea
+Perambalur|Maize; Handicrafts
+Pudukkottai|Engineering products; Cashew
+Ramanathapuram|Marine foods; Dry fish
+Ranipet|Leather products
+Salem|Silver jewellery; Salem silk
+Sivaganga|Coir products; Miniature cucumber
+Tenkasi|Coir pith blocks
+Thanjavur|Coconuts; Handicraft and handloom
+Theni|Made-up textiles; Banana
+Thiruvallur|Engineering; Auto components
+Thiruvarur|Agriculture products
+Tiruchirappalli|Engineering products; Leather products
+Tirunelveli|Ready-made garments
+Tirupathur|Leather products
+Tiruppur|Hosiery garments
+Tiruvannamalai|Edible oil
+Thoothukudi|Marine foods
+Vellore|Leather products
+Viluppuram|Rice
+Virudhunagar|Gauze cloth; Sivakasi crackers
+#Telangana
+Adilabad|Cotton bales
+Bhadradri Kothagudem|Chillies
+Hyderabad|Studded gold jewellery
+Jagtial|Mango
+Jangaon|Brass artefacts
+Jayashankar Bhupalapally|Chillies
+Jogulamba Gadwal|Groundnut
+Kamareddy|Soyabean
+Karimnagar|Granite; Silver filigree
+Khammam|Chillies; Granite
+Komaram Bheem|Millets
+Mahabubnagar|Mango
+Mancherial|Mango
+Medak|Processed tomato products
+Medchal Malkajgiri|Pharmaceuticals; Biotech
+Mahabubabad|Chillies
+Mulugu|Chillies
+Nagarkurnool|Mango
+Nalgonda|Cotton
+Narayanpet|Cotton and silk sarees; Custard apple pulp
+Nirmal|Cotton bales
+Nizamabad|Turmeric
+Peddapalli|Rice-based products
+Rajanna Sircilla|Fisheries
+Ranga Reddy|Biscuits; Confectionery
+Sangareddy|Engineering products
+Siddipet|Gollabhama sarees; Cheriyal paintings
+Suryapet|Cement
+Vikarabad|Fuller's earth
+Wanaparthy|Groundnut
+Warangal Rural|Durries
+Warangal Urban|Granite slabs
+Yadadri Bhuvanagiri|Ikat handloom products
+#Tripura
+Dhalai|Queen pineapple; Pineapple products
+Gomati|Risha; Matabari pera
+Khowai|Scented rice
+North Tripura|Agar products
+Sipahijala|Tripura silk; Wood and bamboo handicrafts
+South Tripura|Cashew nuts
+Unokoti|Tea
+West Tripura|Bamboo products
+#Uttar Pradesh
+Agra|Leather products; Stone and marble craft
+Aligarh|Locks and hardware; Metal handicraft
+Ambedkar Nagar|Textile products
+Amethi|Moonj products; Food processing
+Amroha|Dholak; Ready-made garments
+Auraiya|Desi ghee; Milk products
+Ayodhya|Jaggery products
+Azamgarh|Black pottery; Reshmi sari
+Baghpat|Home furnishings
+Bahraich|Wheat stalk handicrafts; Food processing
+Ballia|Bindi (tikuli)
+Balrampur|Pulses processing
+Banda|Shazar stone craft
+Barabanki|Handloom products; Textile products
+Bareilly|Zari and zardozi; Bamboo products
+Basti|Wooden crafts; Vinegar products
+Bhadohi|Carpet (dari)
+Bijnor|Wood craft
+Budaun|Zari and zardozi
+Bulandshahr|Ceramic products
+Chandauli|Zari zardozi; Black rice
+Chitrakoot|Wooden toys; Wood art products
+Deoria|Decorative products; Embroidery and weaving
+Etah|Ghungroo; Brass products
+Etawah|Textile products; Garment embroidery
+Farrukhabad|Textile printing; Zari zardozi
+Fatehpur|Bedsheets; Iron fabrication
+Firozabad|Glassware
+Gautam Buddha Nagar|Ready-made garments; Textile products
+Ghaziabad|Engineering goods
+Ghazipur|Jute wall hangings
+Gonda|Food processing
+Gorakhpur|Terracotta; Ready-made garments
+Hamirpur|Shoes
+Hapur|Home furnishings
+Hardoi|Handloom products; Textile products
+Hathras|Hing processing; Ready-made garments
+Jalaun|Handmade paper; Peas processing
+Jaunpur|Woollen carpets (dari)
+Jhansi|Soft toys; Textile products
+Kannauj|Attar; Incense sticks
+Kanpur Dehat|Zinc utensils; Plastic products
+Kanpur Nagar|Leather products; Hosiery and textile
+Kasganj|Zari zardozi
+Kaushambi|Banana and guava processing
+Kushinagar|Banana fibre products
+Lakhimpur Kheri|Tribal craft; Jaggery products
+Lalitpur|Zari silk sarees; Food processing
+Lucknow|Chikankari; Zari zardozi
+Maharajganj|Furniture
+Mahoba|Gaura stone craft; Metal crafts
+Mainpuri|Tarkashi art; Textile sewing
+Mathura|Sanitary fittings; Thakurji costume
+Mau|Powerloom textile
+Meerut|Sports goods
+Mirzapur|Carpets; Brass metal industry
+Moradabad|Metal craft
+Muzaffarnagar|Jaggery products
+Pilibhit|Flute; Wooden products
+Pratapgarh|Amla products
+Prayagraj|Moonj products; Food processing
+Raebareli|Wood work
+Rampur|Applique and patch work
+Saharanpur|Wood carving
+Sambhal|Horn and bone products
+Sant Kabir Nagar|Brass utensils; Hosiery products
+Shahjahanpur|Zari and zardozi
+Shamli|Rim, axle and iron work
+Shrawasti|Tribal craft; Furniture
+Siddharthnagar|Kala namak rice
+Sitapur|Carpets (dari)
+Sonbhadra|Carpets
+Sultanpur|Moonj products; Iron fabrication
+Unnao|Zari zardozi; Leather products
+Varanasi|Silk products; Gulabi meenakari
+#Uttarakhand
+Almora|Bal mithai
+Bageshwar|Copper products
+Chamoli|Nettle-based products
+Champawat|Himalayan honey
+Dehradun|Bakery
+Haridwar|Jaggery
+Nainital|Aipan products
+Pauri Garhwal|Herbal products
+Pithoragarh|Woollen products
+Rudraprayag|Wood crafts
+Tehri Garhwal|Natural fibre
+Udham Singh Nagar|Moonj grass products
+Uttarkashi|Red rice
+#West Bengal
+Alipurduar|Wooden furniture; Plywood
+Bankura|Terracotta; Dokra
+Birbhum|Leather goods; Kantha
+Cooch Behar|Sital pati; Mekhla dress material
+Dakshin Dinajpur|Wooden mask; Bamboo craft
+Darjeeling|Darjeeling tea; Orange
+Hooghly|Dhaniakhali saree; Costume jewellery
+Howrah|Gems and jewellery; Engineering goods
+Jalpaiguri|Tea; Cane furniture
+Jhargram|Sal leaf products; Sabai grass handicraft
+Kalimpong|Orchids and flowers; Large cardamom
+Kolkata|Leather goods; Ready-made garments
+Malda|Silk products; Makhana
+Murshidabad|Silk sarees; Mango products
+Nadia|Jamdani saree; Clay dolls
+North 24 Parganas|Steel furniture; Jute products
+Paschim Bardhaman|Refractory bricks
+Paschim Medinipur|Patachitra; Mat products
+Purba Bardhaman|Dokra; Rice bran oil
+Purba Medinipur|Processed cashew nuts; Patachitra
+Purulia|Lac products; Chhau mask
+South 24 Parganas|Leather goods; Marine products
+Uttar Dinajpur|Tulaipanji rice; Jute products

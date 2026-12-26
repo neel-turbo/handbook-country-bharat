@@ -1,0 +1,3 @@
+export const NAMES = {
+  an: 'Andaman and Nicobar Islands', ap: 'Andhra Pradesh', ar: 'Arunachal Pradesh', as: 'Assam', br: 'Bihar', cg: 'Chhattisgarh', ch: 'Chandigarh', dl: 'Delhi', dn: 'Dadra and Nagar Haveli and Daman and Diu', ga: 'Goa', gj: 'Gujarat', hp: 'Himachal Pradesh', hr: 'Haryana', jh: 'Jharkhand', jk: 'Jammu and Kashmir', ka: 'Karnataka', kl: 'Keralam', la: 'Ladakh', ld: 'Lakshadweep', mh: 'Maharashtra', ml: 'Meghalaya', mn: 'Manipur', mp: 'Madhya Pradesh', mz: 'Mizoram', nl: 'Nagaland', od: 'Odisha', pb: 'Punjab', py: 'Puducherry', rj: 'Rajasthan', sk: 'Sikkim', tg: 'Telangana', tn: 'Tamil Nadu', tr: 'Tripura', uk: 'Uttarakhand', up: 'Uttar Pradesh', wb: 'West Bengal',
+}
