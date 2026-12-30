@@ -10,6 +10,8 @@ import { HOMES, ORIGINS } from '../data/homes'
 import { patternUrl } from '../lib/pattern'
 import { clean, districtTitle, summary, wikiUrl } from '../lib/wiki'
 import { Arrow } from './India'
+import { ofDistrict, ofPlace, ofState, plain, probe } from '../lib/photos'
+import Photos, { PhotoLink } from './Photos'
 import SeasonBar from './SeasonBar'
 import Native from './Native'
 
@@ -19,7 +21,8 @@ const SECTIONS = [['about', 'About'], ['people', 'People'], ['food', 'Food'], ['
 export function StateHud() {
   const id = useStore((s) => s.state), [last, setLast] = useState(id)
   useEffect(() => { if (id) setLast(id) }, [id])
-  const key = id || last, S = STATES[key], di = useStore((s) => s.district)
+  const key = id || last, S = STATES[key], di = useStore((s) => s.district), pics = useStore((s) => s.photos)
+  useEffect(() => { probe(); return () => put({ photos: null }) }, [id])
   const style = { '--g': S.pal[0], '--i': S.pal[1], '--a': S.pal[2], '--on': textOn(S.pal[2]), '--weave': `url(${patternUrl(key, S)})` }
   return (
     <div className="hud state" style={style}>
@@ -33,9 +36,12 @@ export function StateHud() {
       </motion.div>
       <motion.aside className="panel" aria-label={`${NAMES[key]}: information`} initial={{ x: '105%' }} animate={{ x: 0 }} exit={{ x: '105%' }} transition={{ type: 'tween', duration: 0.75, ease: [0.22, 0.8, 0.2, 1], delay: 0.35 }}>
         <div className="selvedge" aria-hidden="true" />
-        <AnimatePresence mode="wait" initial={false}>
-          {di != null ? <District key={`d${di}`} id={key} i={di} /> : <Sheet key={key} id={key} S={S} />}
-        </AnimatePresence>
+        <div inert={!!pics}>
+          <AnimatePresence mode="wait" initial={false}>
+            {di != null ? <District key={`d${di}`} id={key} i={di} /> : <Sheet key={key} id={key} S={S} />}
+          </AnimatePresence>
+        </div>
+        <AnimatePresence>{pics && <Photos key="photos" of={pics} />}</AnimatePresence>
       </motion.aside>
     </div>
   )
@@ -60,6 +66,7 @@ function Sheet({ id, S }) {
         {S.native[1] !== 'latn' && <Native text={S.native[0]} lang={S.native[1]} />}
         <h2>{NAMES[id]}</h2>
         <p className="line">{S.line}</p>
+        <PhotoLink of={ofState(id)} />
       </header>
       <nav ref={nav} className="tabs" aria-label="Sections">{SECTIONS.map(([k, n]) => <button key={k} aria-current={view === k} onClick={() => jump(k)}>{n}</button>)}</nav>
 
@@ -95,7 +102,7 @@ function Sheet({ id, S }) {
       </section>
 
       <Items id="food" h="Food" list={S.food} />
-      <Items id="places" h="Places to visit" list={S.places} />
+      <Items id="places" h="Places to visit" list={S.places} pic={(n) => <PhotoLink of={ofPlace(id, n)} />} />
 
       <Items id="dance" h="Dance" list={X.d}><h4>Instruments</h4><ul className="run">{X.i.map((x) => <li key={x}>{x}</li>)}</ul></Items>
       <Items id="martial" h="Martial arts and traditional sports" list={X.a} />
@@ -143,8 +150,8 @@ const Homes = ({ H }) => (
     <p><b>Great buildings of old.</b> {H.old}</p>
   </section>
 )
-const Items = ({ id, h, list, lead, children }) => (
-  <section id={`s-${id}`}><h3>{h}</h3>{lead && <p>{lead}</p>}<dl className="items">{list.map(([a, b, u]) => <div key={a}><dt>{a}{u ? <em>World Heritage</em> : null}</dt><dd>{b}</dd></div>)}</dl>{children}</section>
+const Items = ({ id, h, list, lead, pic, children }) => (
+  <section id={`s-${id}`}><h3>{h}</h3>{lead && <p>{lead}</p>}<dl className="items">{list.map(([a, b, u]) => <div key={a} className={pic && 'has-pic'}><dt>{a}{u ? <em>World Heritage</em> : null}</dt><dd>{b}</dd>{pic && <dd className="act">{pic(a)}</dd>}</div>)}</dl>{children}</section>
 )
 const Bar = ({ n, v, max = 100, u = '%', avg }) => (
   <div className="bar"><span>{n}</span><b>{typeof v === 'number' ? fmt(v) : v}{u}</b><i><u style={{ width: `${Math.max(0.5, Math.min(100, (v / max) * 100))}%` }} />{avg != null && <s style={{ left: `${Math.min(100, (avg / max) * 100)}%` }} />}</i></div>
@@ -171,14 +178,14 @@ function Climate({ S }) {
 
 /** All districts, with the product each one is known for. Two-way link with the map. */
 function DistrictList() {
-  const n = useStore((s) => s.toys), hover = useStore((s) => s.hoverDistrict), [q, setQ] = useState('')
+  const sid = useStore((s) => s.state), n = useStore((s) => s.toys), hover = useStore((s) => s.hoverDistrict), [q, setQ] = useState('')
   const list = useMemo(() => (open.d ? open.d.meta.d.map((d, i) => ({ ...d, i })).sort((a, b) => a.n.localeCompare(b.n)) : []), [n, open.d?.id]) // eslint-disable-line react-hooks/exhaustive-deps
   const hits = list.filter((d) => d.n.toLowerCase().includes(q.trim().toLowerCase())), isl = list[0]?.i != null && open.d?.meta.d[0].i === 1
   return (
     <section id="s-districts"><h3>{isl ? 'Islands' : 'Districts'}</h3>
-      <p>{isl ? 'All islands form one district. They are drawn larger than life so that they can be seen.' : `${list.length} on this map, each with a product from the national One District One Product list. Choose one for its census figures.`}</p>
+      <p>{isl ? 'All islands form one district. They are drawn larger than life so that they can be seen.' : `${list.length} on this map, each with a product from the national One District One Product list. Choose one for its census figures, or the picture beside it for photos.`}</p>
       {list.length > 12 && <input type="search" id="find-district" placeholder="Find a district" aria-label="Find a district" value={q} onChange={(e) => setQ(e.target.value)} />}
-      <ul className="dlist">{hits.map((d) => <li key={d.i}><button className={hover === d.i ? 'hot' : ''} onPointerEnter={() => put({ hoverDistrict: d.i })} onPointerLeave={() => put({ hoverDistrict: null })} onClick={() => put({ district: d.i })}><b>{clean(d.n)}</b><span>{d.o?.[0] ?? ''}</span></button></li>)}</ul>
+      <ul className="dlist">{hits.map((d) => <li key={d.i}><button className={hover === d.i ? 'hot' : ''} onPointerEnter={() => put({ hoverDistrict: d.i })} onPointerLeave={() => put({ hoverDistrict: null })} onClick={() => put({ district: d.i })}><b>{clean(d.n)}</b><span>{d.o?.[0] ?? ''}</span></button><PhotoLink of={ofDistrict(sid, open.d.meta.d[d.i])} small /></li>)}</ul>
       {!hits.length && list.length > 0 && <p>No district matches “{q}”.</p>}
     </section>
   )
@@ -193,7 +200,7 @@ function District({ id, i }) {
   const avg = (k) => { const p = all.reduce((a, x) => a + x.c[0], 0); return all.reduce((a, x) => a + x.c[k] * x.c[0], 0) / p }
   return (
     <motion.div className="sheet" initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.22 }}>
-      <header><button className="up" onClick={() => put({ district: null })}><Arrow />All of {NAMES[id]}</button><h2>{d.n}</h2><p className="line">{d.i ? 'Island' : 'District'} in {NAMES[id]}{d.a ? `, ${fmt(d.a)} km² on this map` : ''}</p></header>
+      <header><button className="up" onClick={() => put({ district: null })}><Arrow />All of {NAMES[id]}</button><h2>{d.n}</h2><p className="line">{d.i ? 'Island' : 'District'} in {NAMES[id]}{d.a ? `, ${fmt(d.a)} km² on this map` : ''}</p><PhotoLink of={ofDistrict(id, d)} /></header>
       {d.o && <section><h3>Known for</h3><ul className="known">{d.o.map((x) => <li key={x}>{x}</li>)}</ul><small>One District One Product list, August 2025</small></section>}
       {d.c ? (
         <section><h3>Census 2011</h3>
@@ -209,7 +216,7 @@ function District({ id, i }) {
       ) : d.x ? <section><p>No Indian census has been taken here. The area is claimed by India and administered by Pakistan.</p></section> : d.i ? <section><p>{fmt(c.pop)} people lived on all the islands together in 2011.</p></section> : null}
       <section><h3>From Wikipedia</h3>
         {w === undefined && <p>Loading the summary…</p>}
-        {w && <>{w.img && <img src={w.img} alt="" loading="lazy" />}<p>{w.text}</p></>}
+        {w && <>{w.img && plain(w.img) && <img src={w.img} alt="" loading="lazy" />}<p>{w.text}</p></>}
         <p><a href={w?.url || wikiUrl(title)} target="_blank" rel="noreferrer noopener">{w ? 'Read the full article' : `Open the Wikipedia article on ${clean(d.n)}`}</a></p>
       </section>
     </motion.div>

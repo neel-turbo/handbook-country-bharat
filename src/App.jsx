@@ -34,6 +34,7 @@ export default function App() {
       if (e.key !== 'Escape') return
       const g = get()
       if (g.refsOpen) return put({ refsOpen: false })
+      if (g.photos) return put({ photos: null })
       if (g.stage === 'state') return g.district != null ? put({ district: null }) : closeState()
       if (g.stage === 'india' && !g.busy) backToSolar()
     }

@@ -22,6 +22,8 @@ export const useStore = create((set) => ({
   night: false,
   quality: new URLSearchParams(typeof location !== 'undefined' ? location.search : '').get('q') ?? 'high', // ?q=high|mid|low fixes it
   refsOpen: false,
+  inside: false, // photos can load inside this page
+  photos: null, // subject of the photo panel
   ready: null, // state whose own map is on stage
   gate: null, // { text, k } while someone zooms past a limit
   theme: 'names', // what the labels on the country map show

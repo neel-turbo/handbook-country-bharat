@@ -32,6 +32,10 @@ React, Vite, three.js through React Three Fiber and drei, Framer Motion for the 
 | `src/scene/models/` | The 3D objects, written in code. `kit.js` is the modelling kit |
 | `src/data/states/` | Text and object placement for all 36 states and union territories |
 | `src/data/life/` | Dances, martial arts, kingdoms, crops, instruments, rivers and people for every state; also the eras of the Kingdoms map |
+| `src/lib/photos.js` | Finds the photos of a state, district or place, and filters them by their words. `LOOK` corrects names for the Google link |
+| `src/data/articles.js` | The Wikipedia article and Wikimedia category of every place to visit, matched by hand. Change a source here |
+| `src/lib/people.js`, `people.worker.js` | Looks at each photo and leaves out those with people. `level()` holds the limits |
+| `public/models/` | The model for that check, YOLOX-Nano, with its licence |
 | `src/data/homes.js` | Old homes of every state: house types, building steps, materials, and the old names and first people (`HOMES`, `ORIGINS`) |
 | `src/data/themes.js` | What the labels on the India map can show |
 | `src/data/references.js`, `references2.js` | What the References window shows |
@@ -55,6 +59,10 @@ Open the state's file in `src/data/states/`. Each entry has short keys, for exam
 Model names are the function names in `src/scene/models/`. If you add text in an Indian script, use full font files in `public/fonts`: the ones included hold only the letters the app uses now.
 
 Dances, martial arts and crops live in `src/data/life/`. Their 3D objects use three models: `dancer`, `fighter` and `basket`. The comment at the top of `south.js` explains the keys.
+
+Photos: the **Photos** buttons open a panel at the side with pictures from Wikimedia Commons, and from there Google Images opens in a window beside this one. Google does not let other sites show its results inside their pages. Where outside pictures are blocked, the buttons open Google Images in a new tab.
+
+The pictures come from each place's own Wikipedia article and Wikimedia category, not from a search by name. Every picture is then looked at in the visitor's browser, and those with people in them are left out. That check loads about 18 MB (7 MB if your host compresses files) the first time someone opens photos, and nothing before that. No picture is sent anywhere.
 
 The content looks back on purpose: nothing built, founded or born after about 1900 is shown, and each history starts with the earliest trace of people. Census figures are the exception, because the district maps need them.
 

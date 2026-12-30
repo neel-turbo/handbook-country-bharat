@@ -78,6 +78,12 @@ export const MORE = [
     ['History of Uttarakhand', 'UttarakhandHub', 'https://uttarakhandhub.com/history', 'Chands at Almora from 1563; Ajay Pal of Garhwal'],
     ['History of Kangra district', 'Pahari Student', 'https://paharistudent.com/a-comprehensive-history-of-kangra-district-for-competitive-examinations/', 'Trigarta in Xuanzang’s account'],
   ] },
+  { g: 'Photos', items: [
+    ['Wikimedia Commons', 'Wikimedia Foundation', 'https://commons.wikimedia.org/', 'Photos in the side panel, from the category of each place, with maker and licence'],
+    ['Wikipedia', 'Wikipedia contributors', 'https://en.wikipedia.org/', 'First photo of each place, from its own article'],
+    ['YOLOX', 'Megvii, Apache 2.0', 'https://github.com/Megvii-BaseDetection/YOLOX', 'Small model that finds people in a photo, so that such photos are left out'],
+    ['Google Images', 'Google', 'https://www.google.com/imghp', 'Linked for every state, district and place to visit; nothing is copied from it'],
+  ] },
   { g: 'How old homes were built', items: [
     ['Kath-khuni architecture', 'Sahapedia', 'https://sahapedia.org/the-himalayan-vernacular-kath-khuni-architecture', 'Timber and dry-stone walls of Himachal'],
     ['Dhajji-dewari, the patchwork quilt wall', 'IIT Ropar', 'https://www.iitrpr.ac.in/civil-project-ceva/Dhajji-Dewari', 'Frame, infill, mud plaster and the timbers used in Kashmir'],
