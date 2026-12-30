@@ -23,36 +23,36 @@ React, Vite, three.js through React Three Fiber and drei, Framer Motion for the 
 
 ## Where things are
 
-| Path | What it holds |
-| --- | --- |
-| `src/scene/journey.js` | The story: timings, captions and camera flights between stages |
-| `src/scene/BigBang.jsx`, `Solar.jsx`, `Wake.jsx` | Particles, Sun, planets, Earth; the Sun's flight with the planets' spiral paths |
-| `src/scene/IndiaStage.jsx`, `StateStage.jsx` | The country map and the open state |
-| `src/scene/mapMaterial.js` | Terrain, snow, seasons, night lights and lifting, all on the GPU |
-| `src/scene/models/` | The 3D objects, written in code. `kit.js` is the modelling kit |
-| `src/data/states/` | Text and object placement for all 36 states and union territories |
-| `src/data/life/` | Dances, martial arts, kingdoms, crops, instruments, rivers and people for every state; also the eras of the Kingdoms map |
-| `src/lib/photos.js` | Finds the photos of a state, district or place, and filters them by their words. `LOOK` corrects names for the Google link |
-| `src/data/articles.js` | The Wikipedia article and Wikimedia category of every place to visit, matched by hand. Change a source here |
-| `src/lib/people.js`, `people.worker.js` | Looks at each photo and leaves out those with people. `level()` holds the limits |
-| `public/models/` | The model for that check, YOLOX-Nano, with its licence |
-| `src/data/homes.js` | Old homes of every state: house types, building steps, materials, and the old names and first people (`HOMES`, `ORIGINS`) |
-| `src/data/themes.js` | What the labels on the India map can show |
-| `src/data/references.js`, `references2.js` | What the References window shows |
-| `src/ui/Native.jsx` | Measures each native script so that it never touches the text around it |
-| `src/scene/zoom.js` | Wheel, trackpad and pinch zoom |
-| `src/scene/warm.js` | Builds shaders and uploads textures during the intro |
-| `src/ui/` | Panels, buttons and labels |
-| `public/geo/` | Baked boundaries, census figures and district products |
-| `tools/` | The Python scripts that made `public/geo` and `public/tex` |
-| `dev/models.html` | A gallery of every 3D object: `npm run dev`, then open `/dev/models.html` |
+| Path                                             | What it holds                                                                                                              |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| `src/scene/journey.js`                           | The story: timings, captions and camera flights between stages                                                             |
+| `src/scene/BigBang.jsx`, `Solar.jsx`, `Wake.jsx` | Particles, Sun, planets, Earth; the Sun's flight with the planets' spiral paths                                            |
+| `src/scene/IndiaStage.jsx`, `StateStage.jsx`     | The country map and the open state                                                                                         |
+| `src/scene/mapMaterial.js`                       | Terrain, snow, seasons, night lights and lifting, all on the GPU                                                           |
+| `src/scene/models/`                              | The 3D objects, written in code. `kit.js` is the modelling kit                                                             |
+| `src/data/states/`                               | Text and object placement for all 36 states and union territories                                                          |
+| `src/data/life/`                                 | Dances, martial arts, kingdoms, crops, instruments, rivers and people for every state; also the eras of the Kingdoms map   |
+| `src/lib/photos.js`                              | Finds the photos of a state, district or place, and filters them by their words. `LOOK` corrects names for the Google link |
+| `src/data/articles.js`                           | The Wikipedia article and Wikimedia category of every place to visit, matched by hand. Change a source here                |
+| `src/lib/people.js`, `people.worker.js`          | Looks at each photo and leaves out those with people. `level()` holds the limits                                           |
+| `public/models/`                                 | The model for that check, YOLOX-Nano, with its licence                                                                     |
+| `src/data/homes.js`                              | Old homes of every state: house types, building steps, materials, and the old names and first people (`HOMES`, `ORIGINS`)  |
+| `src/data/themes.js`                             | What the labels on the India map can show                                                                                  |
+| `src/data/references.js`, `references2.js`       | What the References window shows                                                                                           |
+| `src/ui/Native.jsx`                              | Measures each native script so that it never touches the text around it                                                    |
+| `src/scene/zoom.js`                              | Wheel, trackpad and pinch zoom                                                                                             |
+| `src/scene/warm.js`                              | Builds shaders and uploads textures during the intro                                                                       |
+| `src/ui/`                                        | Panels, buttons and labels                                                                                                 |
+| `public/geo/`                                    | Baked boundaries, census figures and district products                                                                     |
+| `tools/`                                         | The Python scripts that made `public/geo` and `public/tex`                                                                 |
+| `dev/models.html`                                | A gallery of every 3D object: `npm run dev`, then open `/dev/models.html`                                                  |
 
 ## Change the content
 
 Open the state's file in `src/data/states/`. Each entry has short keys, for example `food`, `places`, `dress`, `hist`. To add a 3D object, add a line to `m`:
 
 ```js
-['tiger', 76.45, 26.0, 'Ranthambore tiger', 'wild']
+["tiger", 76.45, 26.0, "Ranthambore tiger", "wild"];
 // model, longitude, latitude, label, panel section it opens
 ```
 
@@ -94,3 +94,7 @@ The content looks back on purpose: nothing built, founded or born after about 19
 - District pages load a summary from Wikipedia when the site is online.
 
 The References window in the app lists every source with its licence.
+
+## Licence
+
+The code and text are under the [MIT licence](LICENSE), © 2026 neel-turbo. Maps, textures, fonts and the photo-check model belong to their makers and keep their own terms, listed in [THIRD-PARTY.md](THIRD-PARTY.md).
